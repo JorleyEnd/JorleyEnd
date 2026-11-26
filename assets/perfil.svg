@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150">
   <style>
-    text { font-family: "Segoe UI", Ubuntu, sans-serif; fill: #e6edf3; }
-    .user { font-size: 13px; fill: #58a6ff; }
+    text { font-family: "JetBrains Mono", Consolas, "DejaVu Sans Mono", monospace; fill: #e4e4ec; }
+    .user { font-size: 13px; fill: #a8d8e8; }
     .nome { font-size: 24px; font-weight: bold; }
-    .desc { font-size: 13px; fill: #8b949e; }
+    .desc { font-size: 13px; fill: #8f8aa8; }
     .tag  { font-size: 12px; }
   </style>
 
-  <rect x="0.5" y="0.5" width="479" height="149" rx="10" fill="#0d1117" stroke="#8957e5"/>
+  <rect x="0.5" y="0.5" width="479" height="149" rx="10" fill="#0d0b14" stroke="#9d8ce0"/>
 
-  <circle cx="55" cy="55" r="32" fill="#8957e5"/>
+  <circle cx="55" cy="55" r="32" fill="#9d8ce0"/>
   <clipPath id="redondo">
   <circle cx="55" cy="55" r="32"/>
     </clipPath>

@@ -2,8 +2,9 @@
   <img src="assets/banner.svg" width="100%" alt="Terminal: estudante de cibersegurança, aprendendo Linux">
 </p>
 
-<h1 align="center">Oi 👋, eu sou Jorley</h1>
-<h3 align="center">Estudante de cibersegurança</h3>
+<p align="center">
+  <img src="assets/perfil.svg" width="480" alt="Cartão de perfil">
+</p>
 
 <h2 align="center">Sobre mim</h2>
 

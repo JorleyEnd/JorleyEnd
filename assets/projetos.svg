@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200">
   <style>
-    text { font-family: "Segoe UI", Ubuntu, sans-serif; fill: #e6edf3; }
-    .mono { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 12px; fill: #3fb950; }
+    text { font-family: "JetBrains Mono", Consolas, "DejaVu Sans Mono", monospace; fill: #e4e4ec; }
+    .mono { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 12px; fill: #9d8ce0; }
     .titulo { font-size: 15px; font-weight: bold; }
-    .desc { font-size: 12px; fill: #8b949e; }
-    .tag  { font-size: 11px; fill: #58a6ff; }
+    .desc { font-size: 12px; fill: #8f8aa8; }
+    .tag  { font-size: 11px; fill: #a8d8e8; }
   </style>
 
-  <rect x="0.5" y="0.5" width="479" height="199" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="479" height="199" rx="10" fill="#0d0b14" stroke="#2a2638"/>
   <text x="20" y="28" class="mono">PROJETOS $ ./listar.sh</text>
 
   <g transform="translate(20, 45)">
-    <rect width="215" height="135" rx="8" fill="#161b22" stroke="#30363d"/>
+    <rect width="215" height="135" rx="8" fill="#16131f" stroke="#2a2638"/>
     <text x="14" y="30" class="titulo">meu-perfil</text>
     <text x="14" y="58" class="desc">Meu README do GitHub</text>
     <text x="14" y="76" class="desc">feito com SVG e CSS.</text>
@@ -19,7 +19,7 @@
   </g>
 
   <g transform="translate(245, 45)">
-    <rect width="215" height="135" rx="8" fill="#161b22" stroke="#30363d"/>
+    <rect width="215" height="135" rx="8" fill="#16131f" stroke="#2a2638"/>
     <text x="14" y="30" class="titulo">em-breve</text>
     <text x="14" y="58" class="desc">Estou estudando para</text>
     <text x="14" y="76" class="desc">criar o próximo.</text>

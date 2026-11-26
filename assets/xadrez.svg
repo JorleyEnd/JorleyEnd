@@ -2,9 +2,9 @@
   <style>
     text { font-family: "Segoe UI Symbol", "DejaVu Sans", sans-serif; text-anchor: middle; }
     .p { font-size: 32px; }
-    .branca { fill: #ffffff; stroke: #0d1117; stroke-width: 1; }
-    .preta { fill: #8b949e; stroke: #0d1117; stroke-width: 1; }
-    .coord { font-size: 11px; fill: #8b949e; }
+    .branca { fill: #ffffff; stroke: #0d0b14; stroke-width: 1; }
+    .preta { fill: #8f8aa8; stroke: #0d0b14; stroke-width: 1; }
+    .coord { font-size: 11px; fill: #8f8aa8; }
 
     /* cada lance tem sua propria animacao, todas com a mesma duracao */
     .l1 { animation: l1 12s infinite; }
@@ -22,14 +22,14 @@
     @keyframes l6 { 0%, 68% { transform: translate(0, 0); } 73%, 95% { transform: translate(-120px, 120px); } }
   </style>
 
-  <rect width="360" height="360" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect width="360" height="360" rx="10" fill="#0d0b14" stroke="#2a2638"/>
 
   <!-- tabuleiro: um fundo escuro e um padrao 80x80 com as casas claras -->
   <defs>
     <pattern id="casas" x="20" y="20" width="80" height="80" patternUnits="userSpaceOnUse">
-      <rect width="80" height="80" fill="#1c2b3a"/>
-      <rect width="40" height="40" fill="#34495e"/>
-      <rect x="40" y="40" width="40" height="40" fill="#34495e"/>
+      <rect width="80" height="80" fill="#221e32"/>
+      <rect width="40" height="40" fill="#4a4366"/>
+      <rect x="40" y="40" width="40" height="40" fill="#4a4366"/>
     </pattern>
   </defs>
   <rect x="20" y="20" width="320" height="320" fill="url(#casas)"/>
