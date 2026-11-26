@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Terminal no modo silencioso">
+  <img src="assets/banner.svg" width="100%" alt="Terminal com acesso restrito">
 </p>
 
 <p align="center">

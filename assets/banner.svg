@@ -13,8 +13,8 @@
   <text x="30" y="40" class="claro">jorley@github</text>
   <line x1="30" y1="52" x2="155" y2="52" stroke="#e4e4ec" stroke-width="2"/>
 
-  <text x="30" y="82" xml:space="preserve"><tspan class="lilas">status</tspan>  observando</text>
-  <text x="30" y="106" xml:space="preserve"><tspan class="lilas">modo</tspan>    silencioso</text>
+  <text x="30" y="82" xml:space="preserve"><tspan class="lilas">log</tspan>     vazio</text>
+  <text x="30" y="106" xml:space="preserve"><tspan class="lilas">acesso</tspan>  restrito</text>
 
   <rect x="48" y="126" width="116" height="22" rx="11" fill="#2a2638"/>
   <rect x="48" y="126" width="78" height="22" rx="11" fill="#9d8ce0"/>
