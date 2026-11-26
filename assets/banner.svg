@@ -2,15 +2,15 @@
   <style>
     text { font-family: "JetBrains Mono", Consolas, "DejaVu Sans Mono", monospace; fill: #e4e4ec; font-size: 16px; }
     .lilas { fill: #9d8ce0; }
-    .azul { fill: #a8d8e8; font-weight: bold; }
+    .claro { fill: #c4b5fd; font-weight: bold; }
     .escuro { fill: #0d0b14; }
-    .cursor { fill: #a8d8e8; animation: piscar 1s steps(1) infinite; }
+    .cursor { fill: #c4b5fd; animation: piscar 1s steps(1) infinite; }
     @keyframes piscar { 50% { opacity: 0; } }
   </style>
 
   <rect x="0.5" y="0.5" width="799" height="189" rx="10" fill="#0d0b14" stroke="#2a2638"/>
 
-  <text x="30" y="40" class="azul">jorley@github</text>
+  <text x="30" y="40" class="claro">jorley@github</text>
   <line x1="30" y1="52" x2="155" y2="52" stroke="#e4e4ec" stroke-width="2"/>
 
   <text x="30" y="82"><tspan class="lilas">sobre</tspan>  estudante de cibersegurança</text>
@@ -22,16 +22,16 @@
   <text x="87" y="142" text-anchor="middle" class="escuro">jorley</text>
   <text x="145" y="142" text-anchor="middle">~</text>
   <path d="M42 137 H30 V164 H36" fill="none" stroke="#9d8ce0" stroke-width="2"/>
-  <text x="43" y="170" class="azul">❯</text>
+  <text x="43" y="170" class="claro">❯</text>
   <rect x="62" y="156" width="9" height="17" class="cursor"/>
 
   <g transform="translate(600, 164)">
     <circle cx="0" r="5" fill="#4a4760"/>
     <circle cx="27" r="5" fill="#c8c4dc"/>
-    <circle cx="54" r="5" fill="#48a0b0"/>
+    <circle cx="54" r="5" fill="#8573c9"/>
     <circle cx="81" r="5" fill="#9d8ce0"/>
-    <circle cx="108" r="5" fill="#7b8fd6"/>
-    <circle cx="135" r="5" fill="#e0b060"/>
-    <circle cx="162" r="5" fill="#7fc4a8"/>
+    <circle cx="108" r="5" fill="#6f5fb0"/>
+    <circle cx="135" r="5" fill="#5a4c8f"/>
+    <circle cx="162" r="5" fill="#453a6e"/>
   </g>
 </svg>
