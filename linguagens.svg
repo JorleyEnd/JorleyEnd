@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240">
+  <style>
+    text { font-family: "JetBrains Mono", Consolas, "DejaVu Sans Mono", monospace; fill: #e4e4ec; font-size: 13px; }
+    .titulo { font-size: 16px; font-weight: bold; }
+    .status { fill: #8f8aa8; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="479" height="239" rx="10" fill="#0d0b14" stroke="#2a2638"/>
+  <text x="20" y="32" class="titulo">Estudos em cibersegurança</text>
+
+  <circle cx="24" cy="61" r="4" fill="#c4b5fd"/>
+  <text x="38" y="65">Linux</text>
+  <text x="460" y="65" text-anchor="end" class="status">estudando</text>
+
+  <circle cx="24" cy="91" r="4" fill="#2a2638"/>
+  <text x="38" y="95">Redes</text>
+  <text x="460" y="95" text-anchor="end" class="status">em breve</text>
+
+  <circle cx="24" cy="121" r="4" fill="#2a2638"/>
+  <text x="38" y="125">Lógica</text>
+  <text x="460" y="125" text-anchor="end" class="status">em breve</text>
+
+  <circle cx="24" cy="151" r="4" fill="#2a2638"/>
+  <text x="38" y="155">Web e OWASP Top 10</text>
+  <text x="460" y="155" text-anchor="end" class="status">em breve</text>
+
+  <circle cx="24" cy="181" r="4" fill="#2a2638"/>
+  <text x="38" y="185">C</text>
+  <text x="460" y="185" text-anchor="end" class="status">em breve</text>
+
+  <circle cx="24" cy="211" r="4" fill="#2a2638"/>
+  <text x="38" y="215">Python</text>
+  <text x="460" y="215" text-anchor="end" class="status">em breve</text>
+</svg>
