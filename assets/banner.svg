@@ -16,7 +16,6 @@
   <text x="30" y="82" xml:space="preserve"><tspan class="lilas">status</tspan>  observando</text>
   <text x="30" y="106" xml:space="preserve"><tspan class="lilas">modo</tspan>    silencioso</text>
 
-  <!-- prompt -->
   <rect x="48" y="126" width="116" height="22" rx="11" fill="#2a2638"/>
   <rect x="48" y="126" width="78" height="22" rx="11" fill="#9d8ce0"/>
   <text x="87" y="142" text-anchor="middle" class="escuro">jorley</text>
