@@ -1,22 +1,16 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Terminal: estudante de cibersegurança, aprendendo Linux">
+  <img src="assets/banner.svg" width="100%" alt="Terminal no modo silencioso">
 </p>
 
 <p align="center">
   <img src="assets/perfil.svg" width="480" alt="Cartão de perfil">
 </p>
 
-<h2 align="center">Sobre mim</h2>
+<p align="center">
+  <img src="assets/xadrez.svg" width="320" alt="Replay de uma partida de xadrez">
+</p>
 
-<img align="right" src="assets/xadrez.svg" width="300" alt="Replay de uma partida de xadrez">
-
-<p>Estou começando em cibersegurança e uso este espaço para guardar meus projetos.</p>
-
-<p>No momento estou estudando <b>Linux</b>. Depois quero seguir para redes, lógica de programação e segurança web.</p>
-
-<p>Ao lado: Abertura Italiana<br>(1. e4 e5 2. Cf3 Cc6 3. Bc4 Bc5)</p>
-
-<br clear="right">
+<p align="center"><code>sua vez.</code></p>
 
 <h2 align="center">Estudos</h2>
 
