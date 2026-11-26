@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180">
+  <style>
+    text { font-family: Consolas, "DejaVu Sans Mono", monospace; fill: #e6edf3; font-size: 16px; }
+    .verde { fill: #3fb950; }
+    .cursor { fill: #3fb950; animation: piscar 1s steps(1) infinite; }
+    @keyframes piscar { 50% { opacity: 0; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="799" height="179" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="20" r="6" fill="#27c93f"/>
+  <line x1="0" y1="40" x2="800" y2="40" stroke="#30363d"/>
+
+  <text x="30" y="75"><tspan class="verde">jorley@github:~$</tspan> whoami</text>
+  <text x="30" y="100">estudante de cibersegurança</text>
+  <text x="30" y="130"><tspan class="verde">jorley@github:~$</tspan> cat agora.txt</text>
+  <text x="30" y="155">aprendendo Linux</text>
+  <rect x="195" y="142" width="9" height="16" class="cursor"/>
+</svg>
